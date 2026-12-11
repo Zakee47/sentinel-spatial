@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 316" role="img" aria-labelledby="title desc">
+  <title id="title">Sentinel spatial event pipeline</title>
+  <desc id="desc">An illustrated warehouse aisle and a pulsing path from observation to a shared digital twin and operations.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#101c33"/>
+      <stop offset="1" stop-color="#091223"/>
+    </linearGradient>
+    <linearGradient id="floor" x2="0" y2="1">
+      <stop stop-color="#1b3555"/>
+      <stop offset="1" stop-color="#121f36"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#2b4261"/>
+    </pattern>
+    <path id="route" d="M488 66H728Q752 66 752 90V134Q752 158 776 158H940Q964 158 964 182V224Q964 248 940 248H584"/>
+    <g id="rack" stroke-linejoin="round">
+      <path d="M0 0l19-10 62 28-19 10z" fill="#355679" stroke="#6183a6"/>
+      <path d="M62 28l19-10v64L62 92z" fill="#203852" stroke="#6183a6"/>
+      <path d="M0 0l62 28v64L0 64z" fill="#11223b" stroke="#6183a6"/>
+      <path d="M0 23l62 28M0 43l62 28M22 10v64M42 19v64" stroke="#496887"/>
+      <path d="M5 9l12 5v11L5 20zm20 9l12 5v11l-12-5zm20 9l12 5v11l-12-5zM5 32l12 5v10L5 42zm20 9l12 5v10l-12-5zm20 9l12 5v10l-12-5z" fill="#6f9cc8"/>
+    </g>
+    <style>
+      .pulse { animation: pulse 2s ease-in-out infinite alternate; }
+      @keyframes pulse { from { opacity: .25 } to { opacity: 1 } }
+      @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } .signal { display: none; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1038" height="314" rx="22" fill="url(#bg)" stroke="#29425f" stroke-width="2"/>
+  <path d="M457 2h560a21 21 0 0 1 21 21v270a21 21 0 0 1-21 21H457z" fill="url(#dots)" opacity=".6"/>
+  <path d="M456 29v258" stroke="#29425f"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="2">
+    <text x="37" y="44" fill="#8fbfff">SENTINEL / SITE VIEW</text>
+  </g>
+  <g transform="translate(30 28)" stroke-linejoin="round">
+    <path d="M21 171l151-70 199 89-151 72z" fill="url(#floor)" stroke="#5d81a5"/>
+    <path d="M21 171v9l199 92 151-73v-9l-151 72z" fill="#121d30" stroke="#395a7a"/>
+    <path d="M71 148l199 90m-150-113 199 90m-259-27 151-70M99 207l152-71m-112 89 151-72m-111 90 152-71" fill="none" stroke="#314c6b"/>
+    <use href="#rack" x="133" y="73"/>
+    <use href="#rack" x="195" y="101"/>
+    <use href="#rack" x="257" y="129"/>
+    <path d="M74 169l95 43 79-36" fill="none" stroke="#67dfdd" stroke-width="2" stroke-dasharray="5 5"/>
+    <path d="M73 120l-22 54 92-16z" fill="#619dff" fill-opacity=".17" stroke="#619dff" stroke-opacity=".65"/>
+    <g class="pulse" fill="none" stroke="#67dfdd">
+      <ellipse cx="169" cy="212" rx="22" ry="11"/>
+      <ellipse cx="169" cy="212" rx="36" ry="17" opacity=".45"/>
+    </g>
+    <circle cx="169" cy="212" r="4.5" fill="#a9ffef"/>
+    <circle cx="73" cy="120" r="5" fill="#8fbfff"/>
+  </g>
+  <use href="#route" fill="none" stroke="#3a617d" stroke-width="2" stroke-dasharray="4 6"/>
+  <g class="signal" fill="#80fff0">
+    <circle r="11" opacity=".17"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#route"/></animateMotion></circle>
+    <circle r="4"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#route"/></animateMotion></circle>
+  </g>
+  <g stroke="#416787">
+    <rect x="514" y="41" width="197" height="51" rx="9" fill="#182b46"/>
+    <rect x="783" y="132" width="151" height="51" rx="9" fill="#182b46"/>
+    <rect x="634" y="222" width="251" height="51" rx="9" fill="#182b46"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" font-weight="700">
+    <text x="530" y="72" fill="#8fbfff">01</text>
+    <text x="567" y="72" fill="#eff6ff">Observations</text>
+    <text x="798" y="163" fill="#8fbfff">02</text>
+    <text x="833" y="163" fill="#eff6ff">Site twin</text>
+    <text x="651" y="253" fill="#67dfdd">03</text>
+    <text x="686" y="253" fill="#eff6ff">Reviews &amp; tasks</text>
+  </g>
+</svg>
